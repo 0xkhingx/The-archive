@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE ARCHIVE — Curated Excellence</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+============================================================ -->
+<header class="site-header" id="site-header">
+  <nav class="nav-inner">
+    <div class="nav-left">
+      <a href="#" class="nav-link" data-page="collections">COLLECTIONS</a>
+      <a href="#" class="nav-link" data-page="new-arrivals">NEW ARRIVALS</a>
+      <a href="#" class="nav-link" data-page="editorial">EDITORIAL</a>
+    </div>
+    <div class="nav-logo">
+      <a href="#" class="logo" data-page="home">THE ARCHIVE</a>
+    </div>
+    <div class="nav-right">
+      <button class="nav-icon-btn" aria-label="Search" data-page="shop-all">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="nav-icon-btn" aria-label="Profile" data-page="profile">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="nav-icon-btn cart-btn" aria-label="Shopping Bag" data-page="bag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">2</span>
+      </button>
+    </div>
+  </nav>
+  <!-- Mobile nav -->
+  <div class="nav-mobile">
+    <a href="#" class="logo" data-page="home">THE ARCHIVE</a>
+    <div class="nav-mobile-icons">
+      <button class="nav-icon-btn" aria-label="Menu" id="mobile-menu-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <button class="nav-icon-btn cart-btn" aria-label="Shopping Bag" data-page="bag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">2</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#" class="mobile-menu-link" data-page="collections">COLLECTIONS</a>
+    <a href="#" class="mobile-menu-link" data-page="new-arrivals">NEW ARRIVALS</a>
+    <a href="#" class="mobile-menu-link" data-page="editorial">EDITORIAL</a>
+    <a href="#" class="mobile-menu-link" data-page="profile">PROFILE</a>
+    <a href="#" class="mobile-menu-link" data-page="shop-all">SHOP ALL</a>
+  </div>
+</header>
+
+<!-- ============================================================
+     PAGE: HOME
+============================================================ -->
+<main id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="hero-title">THE<br>AUTUMN<br>RESURGENCE</h1>
+      <p class="hero-sub">A curated selection of seasonal silhouettes. Emphasizing structure, warmth, and the tension between raw material and refined execution.</p>
+      <a href="#" class="btn btn-primary" data-page="new-arrivals">EXPLORE THE DROP →</a>
+    </div>
+    <div class="hero-image">
+      <!-- IMAGE PLACEHOLDER: Hero featured image - Replace with actual product image -->
+      <div class="hero-img-placeholder" data-image="hero-featured" data-alt="Structured Wool Overcoat">
+        <div class="hero-img-overlay">
+          <div class="hero-featured-tag">
+            <span>FEATURED</span>
+            <strong>Structured Wool Overcoat</strong>
+          </div>
+        </div>
+        <div class="hero-bg-art"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Drops -->
+  <section class="section latest-drops">
+    <div class="section-header">
+      <h2 class="section-title">LATEST DROPS</h2>
+      <div class="filter-tabs">
+        <button class="filter-tab active">ALL</button>
+        <button class="filter-tab">OUTERWEAR</button>
+        <button class="filter-tab">KNITWEAR</button>
+        <button class="filter-tab">ACCESSORIES</button>
+      </div>
+    </div>
+    <div class="drops-grid">
+      <div class="drop-card drop-card--large">
+        <!-- IMAGE: The Alpine Heavy Knit - Replace src with actual product image -->
+        <div class="product-img-wrap" data-product="alpine-heavy-knit">
+          <img src="assets/placeholder-product.jpg" alt="The Alpine Heavy Knit" class="product-img product-img--knit" data-image="alpine-heavy-knit">
+        </div>
+        <div class="drop-card-info">
+          <span class="product-label">KNITWEAR / AW-001</span>
+          <h3 class="product-name">The Alpine Heavy Knit</h3>
+          <span class="product-price accent">$480</span>
+        </div>
+      </div>
+      <div class="drop-card-stack">
+        <div class="drop-card drop-card--small">
+          <!-- IMAGE: Brushed Alpaca Scarf -->
+          <div class="product-img-wrap" data-product="alpaca-scarf">
+            <img src="assets/placeholder-product.jpg" alt="Brushed Alpaca Scarf" class="product-img product-img--scarf" data-image="alpaca-scarf">
+          </div>
+          <div class="drop-card-info-inline">
+            <span class="product-name-sm">Brushed Alpaca Scarf</span>
+            <span class="product-price-sm accent">$165</span>
+          </div>
+        </div>
+        <div class="drop-card drop-card--small">
+          <!-- IMAGE: Architectural Crossbody -->
+          <div class="product-img-wrap" data-product="architectural-crossbody">
+            <img src="assets/placeholder-product.jpg" alt="Architectural Crossbody" class="product-img product-img--bag" data-image="architectural-crossbody">
+          </div>
+          <div class="drop-card-info-inline">
+            <span class="product-name-sm">Architectural Crossbody</span>
+            <span class="product-price-sm accent">$520</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Banner -->
+  <section class="editorial-banner">
+    <div class="editorial-banner-inner">
+      <h2 class="editorial-banner-title">MATERIAL<br>TENSION</h2>
+      <a href="#" class="btn btn-ghost" data-page="editorial">READ EDITORIAL</a>
+    </div>
+  </section>
+
+  <!-- Footwear Edit -->
+  <section class="section footwear-edit">
+    <h2 class="section-label">THE FOOTWEAR EDIT</h2>
+    <div class="footwear-grid">
+      <div class="footwear-card">
+        <!-- IMAGE: Commando Chelsea Boot -->
+        <img src="assets/placeholder-product.jpg" alt="Commando Chelsea Boot" class="product-img product-img--boot" data-image="chelsea-boot">
+        <h3 class="product-name">Commando Chelsea Boot</h3>
+        <span class="product-price accent">$650</span>
+      </div>
+      <div class="footwear-card">
+        <!-- IMAGE: Archive Low Top -->
+        <img src="assets/placeholder-product.jpg" alt="Archive Low Top" class="product-img product-img--lowtop" data-image="archive-lowtop">
+        <h3 class="product-name">Archive Low Top</h3>
+        <span class="product-price accent">$380</span>
+      </div>
+      <div class="footwear-card">
+        <!-- IMAGE: Structured Penny Loafer -->
+        <img src="assets/placeholder-product.jpg" alt="Structured Penny Loafer" class="product-img product-img--loafer" data-image="penny-loafer">
+        <h3 class="product-name">Structured Penny Loafer</h3>
+        <span class="product-price accent">$510</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline accent">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: COLLECTIONS
+============================================================ -->
+<main id="page-collections" class="page">
+  <section class="section">
+    <h1 class="page-hero-title">Curated<br>Collections</h1>
+    <p class="page-hero-sub">Discover our seasonal edits, defined by uncompromising quality and architectural silhouettes.</p>
+  </section>
+  <section class="collections-grid">
+    <!-- IMAGE: Ready-to-Wear Collection -->
+    <div class="collection-item collection-item--large">
+      <div class="collection-img collection-img--rtw">
+        <img src="assets/mohamadreza-khashay-ziubUDopHmc-unsplash.jpg" alt="Ready-to-Wear Collection" data-image="collection-rtw">
+      </div>
+      <div class="collection-meta">
+        <span class="collection-num">01 / RTW</span>
+        <h2 class="collection-name">Ready-to-Wear</h2>
+        <p class="collection-desc">Tailored precision meets everyday utility. A foundation of essential silhouettes.</p>
+        <a href="#" class="collection-explore accent" data-page="shop-all">EXPLORE</a>
+      </div>
+    </div>
+    <!-- IMAGE: Accessories Collection -->
+    <div class="collection-item">
+      <div class="collection-img collection-img--acc">
+        <img src="assets/Accessories collection.jpg" alt="Accessories Collection" data-image="collection-acc">
+      </div>
+      <div class="collection-meta">
+        <span class="collection-num">02 / ACC</span>
+        <h2 class="collection-name">Accessories</h2>
+        <a href="#" class="collection-explore accent" data-page="shop-all">EXPLORE</a>
+      </div>
+    </div>
+    <!-- IMAGE: Footwear Collection -->
+    <div class="collection-item">
+      <div class="collection-img collection-img--ftw">
+        <img src="assets/valna-studio-mU88MlEFcoU-unsplash.jpg" alt="Footwear Collection" data-image="collection-ftw">
+      </div>
+      <div class="collection-meta">
+        <span class="collection-num">03 / FTW</span>
+        <h2 class="collection-name">Footwear</h2>
+        <a href="#" class="collection-explore accent" data-page="shop-all">EXPLORE</a>
+      </div>
+    </div>
+    <!-- IMAGE: Editorial Collection -->
+    <div class="collection-item">
+      <div class="collection-img collection-img--edit">
+        <img src="assets/cesar-la-rosa-MI6UcceQTFY-unsplash.jpg" alt="Editorial Collection" data-image="collection-edit">
+      </div>
+      <div class="collection-meta">
+        <span class="collection-num">04 / EDIT</span>
+        <h2 class="collection-name">Editorial</h2>
+        <p class="collection-desc">Narratives behind the garments. Interviews, photo essays, and visual explorations.</p>
+        <a href="#" class="collection-explore accent" data-page="editorial">EXPLORE</a>
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-brand-sub accent">A CURATED SELECTION OF MODERN ESSENTIALS.<br>DESIGNED FOR THE DISCERNING INDIVIDUAL.</p>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: NEW ARRIVALS
+============================================================ -->
+<main id="page-new-arrivals" class="page">
+  <section class="new-arrivals-hero">
+    <div class="new-arrivals-text">
+      <h1 class="na-title">THE<br>AUTUMN<br>RESURGENCE</h1>
+      <p class="na-sub">A curated selection of seasonal silhouettes. Emphasizing structure, warmth, and the tension between raw material and refined execution.</p>
+      <a href="#" class="btn btn-primary">EXPLORE THE DROP →</a>
+    </div>
+    <div class="na-featured">
+      <div class="na-img-placeholder"></div>
+      <div class="na-featured-label">
+        <span>FEATURED</span>
+        <strong>Structured Wool Overcoat</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">LATEST DROPS</h2>
+      <div class="filter-tabs">
+        <button class="filter-tab active">ALL</button>
+        <button class="filter-tab">OUTERWEAR</button>
+        <button class="filter-tab">KNITWEAR</button>
+        <button class="filter-tab">ACCESSORIES</button>
+      </div>
+    </div>
+    <div class="na-drops-grid">
+      <div class="na-drop-main">
+        <!-- IMAGE: The Alpine Heavy Knit (New Arrivals) -->
+        <img src="assets/placeholder-product.jpg" alt="The Alpine Heavy Knit" class="na-drop-img na-drop-img--knit" data-image="na-alpine-knit">
+        <span class="product-label">KNITWEAR / AW-001</span>
+        <h3 class="product-name">The Alpine Heavy Knit</h3>
+        <span class="product-price accent">$480</span>
+      </div>
+      <div class="na-drop-side">
+        <div class="na-side-item">
+          <!-- IMAGE: Brushed Alpaca Scarf (New Arrivals) -->
+          <img src="assets/placeholder-product.jpg" alt="Brushed Alpaca Scarf" class="na-drop-img na-drop-img--scarf" data-image="na-scarf">
+          <div class="na-side-info">
+            <span class="product-name-sm">Brushed Alpaca Scarf</span>
+            <span class="product-price-sm">$165</span>
+          </div>
+        </div>
+        <div class="na-side-item">
+          <!-- IMAGE: Architectural Crossbody (New Arrivals) -->
+          <img src="assets/placeholder-product.jpg" alt="Architectural Crossbody" class="na-drop-img na-drop-img--crossbody" data-image="na-crossbody">
+          <div class="na-side-info">
+            <span class="product-name-sm">Architectural Crossbody</span>
+            <span class="product-price-sm">$520</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="editorial-banner">
+    <div class="editorial-banner-inner">
+      <h2 class="editorial-banner-title">MATERIAL<br>TENSION</h2>
+      <a href="#" class="btn btn-ghost" data-page="editorial">READ EDITORIAL</a>
+    </div>
+  </section>
+
+  <section class="section footwear-edit">
+    <h2 class="section-label">THE FOOTWEAR EDIT</h2>
+    <div class="footwear-grid">
+      <div class="footwear-card">
+        <div class="product-img product-img--boot"></div>
+        <h3 class="product-name">Commando Chelsea Boot</h3>
+        <span class="product-price accent">$650</span>
+      </div>
+      <div class="footwear-card">
+        <div class="product-img product-img--lowtop"></div>
+        <h3 class="product-name">Archive Low Top</h3>
+        <span class="product-price accent">$380</span>
+      </div>
+      <div class="footwear-card">
+        <div class="product-img product-img--loafer"></div>
+        <h3 class="product-name">Structured Penny Loafer</h3>
+        <span class="product-price accent">$510</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline accent">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: SHOP ALL
+============================================================ -->
+<main id="page-shop-all" class="page">
+  <div class="shop-all-layout">
+    <!-- Sidebar Filters -->
+    <aside class="shop-sidebar">
+      <h2 class="sidebar-title">Shop All</h2>
+      <p class="sidebar-desc">Curated pieces for the modern silhouette. Discover our full archival collection.</p>
+
+      <div class="filter-group">
+        <h3 class="filter-group-title">CATEGORY</h3>
+        <label class="filter-checkbox"><input type="checkbox"> Outerwear</label>
+        <label class="filter-checkbox"><input type="checkbox"> Knitwear</label>
+        <label class="filter-checkbox"><input type="checkbox"> Tailoring</label>
+        <label class="filter-checkbox"><input type="checkbox"> Shirting</label>
+        <label class="filter-checkbox"><input type="checkbox"> Trousers</label>
+      </div>
+
+      <div class="filter-group">
+        <h3 class="filter-group-title">SIZE</h3>
+        <div class="size-buttons">
+          <button class="size-btn">XS</button>
+          <button class="size-btn">S</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn active">L</button>
+          <button class="size-btn">XL</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3 class="filter-group-title">COLOR</h3>
+        <div class="color-swatches">
+          <button class="color-swatch" style="background:#1a1a1a" aria-label="Black"></button>
+          <button class="color-swatch" style="background:#f0ede8" aria-label="Ivory"></button>
+          <button class="color-swatch" style="background:#8b7355" aria-label="Tan"></button>
+          <button class="color-swatch" style="background:#2c3e6e" aria-label="Navy"></button>
+          <button class="color-swatch active" style="background:#8b1c24" aria-label="Burgundy"></button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3 class="filter-group-title">PRICE</h3>
+        <div class="price-range">
+          <input type="text" class="price-input" value="$0" />
+          <span>—</span>
+          <input type="text" class="price-input" value="$2000+" />
+        </div>
+      </div>
+    </aside>
+
+    <!-- Product Grid -->
+    <div class="shop-main">
+      <div class="shop-main-header">
+        <div class="active-filters">
+          <span class="filter-tag">SIZE: L <button class="filter-remove">×</button></span>
+          <span class="filter-tag">COLOR: BURGUNDY <button class="filter-remove">×</button></span>
+          <button class="clear-filters">CLEAR ALL</button>
+        </div>
+        <div class="sort-by">
+          <span>SORT BY:</span>
+          <select class="sort-select">
+            <option>NEWEST</option>
+            <option>PRICE: LOW–HIGH</option>
+            <option>PRICE: HIGH–LOW</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <!-- IMAGE: The Architect Coat -->
+        <div class="product-card" data-page="product">
+          <img src="assets/placeholder-product.jpg" alt="The Architect Coat" class="product-card-img product-card-img--coat" data-image="architect-coat">
+          <span class="product-category">OUTERWEAR</span>
+          <h3 class="product-card-name">The Architect Coat</h3>
+          <span class="product-card-price accent">$1,250</span>
+        </div>
+        <!-- IMAGE: Pleated Silk Trouser -->
+        <div class="product-card" data-page="product">
+          <img src="assets/placeholder-product.jpg" alt="Pleated Silk Trouser" class="product-card-img product-card-img--trouser" data-image="silk-trouser">
+          <span class="product-category">TAILORING</span>
+          <h3 class="product-card-name">Pleated Silk Trouser</h3>
+          <span class="product-card-price">$680</span>
+        </div>
+        <!-- IMAGE: Volume Cashmere Knit -->
+        <div class="product-card" data-page="product">
+          <img src="assets/placeholder-product.jpg" alt="Volume Cashmere Knit" class="product-card-img product-card-img--cashmere" data-image="cashmere-knit">
+          <span class="product-category">KNITWEAR</span>
+          <h3 class="product-card-name">Volume Cashmere Knit</h3>
+          <span class="product-card-price">$890</span>
+        </div>
+        <!-- IMAGE: The Asymmetric Drape (Editorial) -->
+        <div class="product-card product-card--editorial" data-page="product">
+          <img src="assets/placeholder-product.jpg" alt="The Asymmetric Drape" class="product-card-img product-card-img--drape" data-image="asymmetric-drape">
+          <span class="product-editorial-label accent">EDITORIAL HIGHLIGHT</span>
+          <h3 class="product-card-name product-card-name--lg">The Asymmetric Drape</h3>
+          <span class="product-card-price">$1,850</span>
+        </div>
+        <!-- IMAGE: Extended Cuff Poplin -->
+        <div class="product-card" data-page="product">
+          <img src="assets/placeholder-product.jpg" alt="Extended Cuff Poplin" class="product-card-img product-card-img--poplin" data-image="cuff-poplin">
+          <span class="product-category">SHIRTING</span>
+          <h3 class="product-card-name">Extended Cuff Poplin</h3>
+          <span class="product-card-price">$420</span>
+        </div>
+      </div>
+
+      <div class="pagination">
+        <button class="page-btn">← Prev</button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <span class="page-ellipsis">...</span>
+        <button class="page-btn">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+        <a href="#" class="footer-link">NEWSLETTER</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: PRODUCT DETAIL
+============================================================ -->
+<main id="page-product" class="page">
+  <div class="product-detail-layout">
+    <!-- Image Stack -->
+    <div class="product-images">
+      <!-- IMAGE: Main Product Image (Oblique Trench Coat) -->
+      <img src="assets/placeholder-product.jpg" alt="Oblique Trench Coat - Main View" class="product-main-img product-main-img--coat" data-image="product-main">
+      <!-- IMAGE: Product Texture/Detail Shot -->
+      <img src="assets/placeholder-product.jpg" alt="Oblique Trench Coat - Texture Detail" class="product-texture-img" data-image="product-texture">
+      <!-- IMAGE: Product Lifestyle Shot -->
+      <img src="assets/placeholder-product.jpg" alt="Oblique Trench Coat - Lifestyle" class="product-lifestyle-img" data-image="product-lifestyle">
+    </div>
+
+    <!-- Product Info -->
+    <div class="product-info-sidebar">
+      <div class="product-breadcrumb">
+        <span>OUTERWEAR</span> / <span>STRUCTURAL SERIES</span> / <span>AW24</span>
+      </div>
+      <h1 class="product-title">Oblique<br>Trench Coat</h1>
+      <p class="product-price-large">$1,850</p>
+      <p class="product-description">A masterclass in asymmetric tailoring. Crafted from dense Italian wool gabardine, this trench features an off-center storm flap and severe architectural shoulder lines that redefine the classic silhouette.</p>
+
+      <div class="product-option">
+        <p class="option-label">COLOR: <strong>ONYX BLACK</strong></p>
+        <div class="color-swatches">
+          <button class="color-swatch active" style="background:#1a1a1a" aria-label="Onyx Black"></button>
+          <button class="color-swatch" style="background:#f0ede8" aria-label="Ivory"></button>
+        </div>
+      </div>
+
+      <div class="product-option">
+        <div class="option-label-row">
+          <p class="option-label">SIZE</p>
+          <a href="#" class="size-guide-link">Size Guide</a>
+        </div>
+        <div class="size-buttons">
+          <button class="size-btn">IT 46</button>
+          <button class="size-btn active">IT 48</button>
+          <button class="size-btn disabled">IT 50</button>
+          <button class="size-btn disabled">IT 52</button>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-full" data-page="bag">ADD TO BAG +</button>
+
+      <div class="product-accordion">
+        <button class="accordion-btn">
+          <span>DETAILS & CARE</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>100% Italian Wool Gabardine. Dry clean only. Made in Italy. Asymmetric double-breasted closure. Internal silk lining.</p>
+        </div>
+        <button class="accordion-btn">
+          <span>SHIPPING & RETURNS</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-content">
+          <p>Complimentary standard delivery 3–5 business days. Express courier $25. Free returns within 14 days.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer site-footer--dark">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline accent">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: SHOPPING BAG
+============================================================ -->
+<main id="page-bag" class="page">
+  <section class="bag-layout">
+    <div class="bag-items">
+      <h1 class="bag-title">SHOPPING BAG</h1>
+      <p class="bag-subtitle">2 items thoughtfully selected.</p>
+
+      <div class="bag-item">
+        <!-- IMAGE: Structured Wool Overcoat (Bag) -->
+        <img src="assets/placeholder-product.jpg" alt="Structured Wool Overcoat" class="bag-item-img bag-item-img--overcoat" data-image="bag-overcoat">
+        <div class="bag-item-info">
+          <span class="bag-item-brand">STUDIO NICHOLSON</span>
+          <h3 class="bag-item-name">Structured Wool Overcoat</h3>
+          <div class="bag-item-variants">
+            <span class="variant-tag">Color: Charcoal</span>
+            <span class="variant-tag">Size: IT 48</span>
+          </div>
+          <div class="bag-item-qty">
+            <button class="qty-btn">−</button>
+            <span class="qty-val">1</span>
+            <button class="qty-btn">+</button>
+          </div>
+        </div>
+        <div class="bag-item-price-col">
+          <span class="bag-item-price">$895</span>
+          <button class="remove-btn">× Remove</button>
+        </div>
+      </div>
+
+      <div class="bag-item">
+        <!-- IMAGE: Heavyweight Cotton Tee (Bag) -->
+        <img src="assets/placeholder-product.jpg" alt="Heavyweight Cotton Tee" class="bag-item-img bag-item-img--tee" data-image="bag-tee">
+        <div class="bag-item-info">
+          <span class="bag-item-brand">JIL SANDER</span>
+          <h3 class="bag-item-name">Heavyweight Cotton Tee</h3>
+          <div class="bag-item-variants">
+            <span class="variant-tag">Color: Optic White</span>
+            <span class="variant-tag">Size: M</span>
+          </div>
+          <div class="bag-item-qty">
+            <button class="qty-btn">−</button>
+            <span class="qty-val">2</span>
+            <button class="qty-btn">+</button>
+          </div>
+        </div>
+        <div class="bag-item-price-col">
+          <span class="bag-item-price">$320</span>
+          <button class="remove-btn">× Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="bag-summary">
+      <h2 class="summary-title">SUMMARY</h2>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span>$1,535.00</span>
+      </div>
+      <div class="summary-shipping">
+        <h3 class="shipping-estimate-label">ESTIMATE SHIPPING</h3>
+        <div class="shipping-estimate-row">
+          <input type="text" class="postal-input" placeholder="Postal Code" />
+          <button class="calculate-btn">Calculate</button>
+        </div>
+        <div class="summary-row">
+          <span>Estimated Delivery</span>
+          <span>TBD</span>
+        </div>
+      </div>
+      <div class="summary-row">
+        <span>Taxes</span>
+        <span class="muted">Calculated at checkout</span>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row summary-total">
+        <strong>Total</strong>
+        <strong>$1,535.00</strong>
+      </div>
+      <button class="btn btn-primary btn-full" data-page="shipping">PROCEED TO CHECKOUT →</button>
+      <p class="secure-label">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        SECURE ENCRYPTED CHECKOUT
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">CONTACT</a>
+        <a href="#" class="footer-link">NEWSLETTER</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: SHIPPING
+============================================================ -->
+<main id="page-shipping" class="page">
+  <div class="checkout-layout">
+    <div class="checkout-form-col">
+      <div class="checkout-breadcrumb">
+        <span class="crumb">INFORMATION</span>
+        <span class="crumb-sep">›</span>
+        <span class="crumb active">SHIPPING</span>
+        <span class="crumb-sep">›</span>
+        <span class="crumb">PAYMENT</span>
+      </div>
+
+      <h1 class="checkout-title">Shipping Address</h1>
+
+      <div class="form-card">
+        <h3 class="form-section-label">CONTACT</h3>
+        <input type="email" class="form-input" placeholder="Email Address" />
+        <label class="form-checkbox-label">
+          <input type="checkbox" class="form-checkbox" />
+          Email me with news and offers
+        </label>
+      </div>
+
+      <div class="form-card">
+        <h3 class="form-section-label">DELIVERY DETAILS</h3>
+        <select class="form-input form-select">
+          <option>United States</option>
+          <option>United Kingdom</option>
+          <option>France</option>
+          <option>Japan</option>
+        </select>
+        <div class="form-row">
+          <input type="text" class="form-input" placeholder="First Name" />
+          <input type="text" class="form-input" placeholder="Last Name" />
+        </div>
+        <input type="text" class="form-input" placeholder="Address" />
+        <input type="text" class="form-input" placeholder="Apartment, suite, etc. (optional)" />
+        <div class="form-row form-row--3">
+          <input type="text" class="form-input" placeholder="City" />
+          <select class="form-input form-select">
+            <option>State</option>
+            <option>NY</option>
+            <option>CA</option>
+          </select>
+          <input type="text" class="form-input" placeholder="ZIP Code" />
+        </div>
+        <input type="tel" class="form-input" placeholder="Phone (For delivery updates)" />
+      </div>
+
+      <h2 class="checkout-section-title">Delivery Method</h2>
+      <div class="delivery-options">
+        <label class="delivery-option active">
+          <div class="delivery-option-info">
+            <input type="radio" name="delivery" checked />
+            <div>
+              <strong>STANDARD DELIVERY</strong>
+              <span>3-5 Business Days</span>
+            </div>
+          </div>
+          <span>Complimentary</span>
+        </label>
+        <label class="delivery-option">
+          <div class="delivery-option-info">
+            <input type="radio" name="delivery" />
+            <div>
+              <strong>EXPRESS COURIER</strong>
+              <span>1-2 Business Days</span>
+            </div>
+          </div>
+          <span>$25.00</span>
+        </label>
+      </div>
+
+      <div class="checkout-actions">
+        <a href="#" class="back-link" data-page="bag">← Return to Information</a>
+        <button class="btn btn-primary" data-page="payment">Continue to Payment</button>
+      </div>
+    </div>
+
+    <!-- Order Summary Sidebar -->
+    <div class="checkout-summary-col">
+      <div class="checkout-summary-card">
+        <h3 class="checkout-summary-title">ORDER SUMMARY</h3>
+        <!-- IMAGE: Structural Wool Overcoat (Checkout) -->
+        <div class="checkout-summary-item">
+          <div class="checkout-item-img-wrap">
+            <img src="assets/placeholder-product.jpg" alt="Structural Wool Overcoat" class="checkout-item-img checkout-item-img--overcoat" data-image="checkout-overcoat">
+            <span class="checkout-item-badge">1</span>
+          </div>
+          <div class="checkout-item-info">
+            <strong>Structural Wool Overcoat</strong>
+            <span>COLOR: CHARCOAL</span>
+            <span>SIZE: M</span>
+          </div>
+          <span class="checkout-item-price">$1,250.00</span>
+        </div>
+        <!-- IMAGE: Poplin Officer Shirt (Checkout) -->
+        <div class="checkout-summary-item">
+          <div class="checkout-item-img-wrap">
+            <img src="assets/placeholder-product.jpg" alt="Poplin Officer Shirt" class="checkout-item-img checkout-item-img--shirt" data-image="checkout-shirt">
+            <span class="checkout-item-badge">2</span>
+          </div>
+          <div class="checkout-item-info">
+            <strong>Poplin Officer Shirt</strong>
+            <span>COLOR: OPTIC WHITE</span>
+            <span>SIZE: 40</span>
+          </div>
+          <span class="checkout-item-price">$680.00</span>
+        </div>
+
+        <div class="discount-row">
+          <input type="text" class="discount-input" placeholder="Gift card or discount code" />
+          <button class="apply-btn">Apply</button>
+        </div>
+
+        <div class="checkout-totals">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$1,930.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span class="muted">Calculated at next step</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-row summary-total">
+            <span>TOTAL</span>
+            <div>
+              <span class="currency-label">USD</span>
+              <strong class="total-large">$1,930.00</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: PAYMENT
+============================================================ -->
+<main id="page-payment" class="page">
+  <div class="checkout-layout">
+    <div class="checkout-form-col">
+      <div class="payment-header">
+        <h1 class="checkout-title">Payment Details</h1>
+        <span class="secure-checkout-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          SECURE CHECKOUT
+        </span>
+      </div>
+      <p class="checkout-sub">Please enter your payment information to complete the order.</p>
+
+      <form id="payment-form">
+        <div class="payment-method-tabs">
+          <button type="button" class="payment-tab active" data-method="card">CREDIT CARD</button>
+          <button type="button" class="payment-tab" data-method="paypal">PAYPAL</button>
+          <button type="button" class="payment-tab" data-method="applepay">APPLE PAY</button>
+        </div>
+
+        <!-- Credit Card Form -->
+        <div class="payment-method-content active" data-method="card">
+          <div class="form-card">
+            <label class="form-label">CARDHOLDER NAME</label>
+            <input type="text" id="cardholder-name" class="form-input" placeholder="JANE DOE" required />
+
+            <label class="form-label">CARD NUMBER</label>
+            <div class="card-number-wrap">
+              <input type="text" id="card-number" class="form-input" placeholder="**** **** **** ****" maxlength="19" required />
+              <svg class="card-icon" id="card-type-icon" width="24" height="16" viewBox="0 0 24 16" fill="none"><rect width="24" height="16" rx="2" fill="#1a1a6b"/><rect y="3" width="24" height="4" fill="#f0b800"/></svg>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label class="form-label">EXPIRATION DATE</label>
+                <input type="text" id="card-expiry" class="form-input" placeholder="MM / YY" maxlength="7" required />
+              </div>
+              <div>
+                <label class="form-label">SECURITY CODE (CVV)</label>
+                <div class="cvv-wrap">
+                  <input type="text" id="card-cvv" class="form-input" placeholder="123" maxlength="4" required />
+                  <button type="button" class="cvv-info" id="cvv-info-btn" aria-label="CVV info" title="3 or 4 digit code on back of card">ⓘ</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PayPal Message -->
+        <div class="payment-method-content" data-method="paypal">
+          <div class="alternative-payment-message">
+            <p>You will be redirected to PayPal to complete your purchase securely.</p>
+            <button type="button" class="btn btn-primary btn-full" id="paypal-btn">Continue with PayPal</button>
+          </div>
+        </div>
+
+        <!-- Apple Pay Message -->
+        <div class="payment-method-content" data-method="applepay">
+          <div class="alternative-payment-message">
+            <p>Complete your purchase using Apple Pay on your device.</p>
+            <button type="button" class="btn btn-primary btn-full" id="applepay-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.03 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              Pay with Apple Pay
+            </button>
+          </div>
+        </div>
+
+        <h2 class="checkout-section-title">Billing Address</h2>
+        <div class="billing-options">
+          <label class="billing-option active" data-billing="same">
+            <span class="radio-dot active"></span>
+            <div>
+              <strong>Same as shipping address</strong>
+              <p id="shipping-address-display">123 Mercer Street, Apt 4B<br>New York, NY 10012<br>United States</p>
+            </div>
+          </label>
+          <label class="billing-option" data-billing="different">
+            <span class="radio-dot"></span>
+            <span>Use a different billing address</span>
+          </label>
+        </div>
+
+        <!-- Different Billing Address Form -->
+        <div class="billing-address-form" id="billing-address-form" style="display: none;">
+          <div class="form-card">
+            <div class="form-row">
+              <div>
+                <label class="form-label">First Name</label>
+                <input type="text" id="billing-firstname" class="form-input" placeholder="First name" />
+              </div>
+              <div>
+                <label class="form-label">Last Name</label>
+                <input type="text" id="billing-lastname" class="form-input" placeholder="Last name" />
+              </div>
+            </div>
+            <label class="form-label">Address</label>
+            <input type="text" id="billing-address1" class="form-input" placeholder="Street address" />
+            <input type="text" id="billing-address2" class="form-input" placeholder="Apt, suite, unit (optional)" />
+            <div class="form-row">
+              <div>
+                <label class="form-label">City</label>
+                <input type="text" id="billing-city" class="form-input" placeholder="City" />
+              </div>
+              <div>
+                <label class="form-label">State / Province</label>
+                <input type="text" id="billing-state" class="form-input" placeholder="State" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label class="form-label">ZIP / Postal Code</label>
+                <input type="text" id="billing-zip" class="form-input" placeholder="ZIP" />
+              </div>
+              <div>
+                <label class="form-label">Country</label>
+                <select id="billing-country" class="form-select">
+                  <option value="US">United States</option>
+                  <option value="CA">Canada</option>
+                  <option value="UK">United Kingdom</option>
+                  <option value="FR">France</option>
+                  <option value="DE">Germany</option>
+                  <option value="IT">Italy</option>
+                  <option value="JP">Japan</option>
+                  <option value="AU">Australia</option>
+                </select>
+              </div>
+            </div>
+            <label class="form-label">Phone (for billing inquiries)</label>
+            <input type="tel" id="billing-phone" class="form-input" placeholder="+1 (555) 000-0000" />
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="checkout-summary-col">
+      <div class="checkout-summary-card">
+        <h3 class="checkout-summary-title">Order Summary</h3>
+        <!-- IMAGE: Structured Wool Blazer (Payment) -->
+        <div class="checkout-summary-item">
+          <img src="assets/placeholder-product.jpg" alt="Structured Wool Blazer" class="checkout-item-img checkout-item-img--blazer" data-image="payment-blazer">
+          <div class="checkout-item-info">
+            <strong>Structured Wool Blazer</strong>
+            <span>COLOR: CHARCOAL | SIZE: 4</span>
+          </div>
+          <span class="checkout-item-price">$850.00</span>
+        </div>
+        <!-- IMAGE: Calfskin Architectural Tote (Payment) -->
+        <div class="checkout-summary-item">
+          <img src="assets/placeholder-product.jpg" alt="Calfskin Architectural Tote" class="checkout-item-img checkout-item-img--tote-red" data-image="payment-tote">
+          <div class="checkout-item-info">
+            <strong>Calfskin Architectural Tote</strong>
+            <span>COLOR: OXBLOOD | OS</span>
+          </div>
+          <span class="checkout-item-price">$1,200.00</span>
+        </div>
+        <div class="checkout-divider"></div>
+        <div class="checkout-totals">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>$2,050.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping (Express)</span>
+            <span>$25.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Taxes</span>
+            <span class="muted">Calculated at next step</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-row summary-total">
+            <strong>Total</strong>
+            <strong>$2,075.00</strong>
+          </div>
+        </div>
+        <button type="submit" form="payment-form" class="btn btn-primary btn-full" id="complete-purchase-btn">COMPLETE PURCHASE</button>
+        <p class="secure-label">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Payments are secure and encrypted.
+        </p>
+        <div class="payment-error" id="payment-error" style="display: none; margin-top: 12px; padding: 12px; background: rgba(176, 28, 36, 0.08); border: 1px solid rgba(176, 28, 36, 0.2); color: var(--accent); font-size: 13px; text-align: center;"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: ORDER CONFIRMATION
+============================================================ -->
+<main id="page-confirmation" class="page">
+  <div class="confirmation-layout">
+    <div class="confirmation-left">
+      <div class="confirmation-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h1 class="confirmation-title">Order Confirmed.</h1>
+      <p class="confirmation-sub">Your acquisition is secure. We are preparing your pieces for shipment. A detailed receipt has been sent to your primary address.</p>
+      <p class="order-number"><strong>ORDER NO.</strong> &nbsp; ARC-8942-X</p>
+
+      <div class="confirmation-cards">
+        <div class="conf-card">
+          <div class="conf-card-header">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <span class="accent">DELIVERY</span>
+          </div>
+          <strong>Express Courier</strong>
+          <p>Estimated Arrival: Oct 12 – Oct 14</p>
+          <p class="conf-card-label">Shipping Address</p>
+          <p>Eleanor Vance<br>1284 W 4th St, Apt 3B<br>New York, NY 10014</p>
+        </div>
+        <div class="conf-card">
+          <div class="conf-card-header">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            <span class="accent">PAYMENT</span>
+          </div>
+          <strong>Visa ending in 4242</strong>
+          <p>Processed securely</p>
+          <div class="payment-line">
+            <span>Subtotal</span><span>$1,450.00</span>
+          </div>
+          <div class="payment-line">
+            <span>Shipping</span><span>Complimentary</span>
+          </div>
+          <div class="payment-line payment-total">
+            <strong>Total</strong><strong>$1,450.00</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="confirmation-actions">
+        <button class="btn btn-primary">Track Order</button>
+        <a href="#" class="back-link" data-page="home">Return to Homepage</a>
+      </div>
+    </div>
+
+    <div class="confirmation-right">
+      <div class="acquired-section">
+        <h3 class="acquired-title">ACQUIRED PIECES</h3>
+        <div class="acquired-item">
+          <div class="acquired-img acquired-img--tote"></div>
+          <div class="acquired-info">
+            <strong>THE OBSIDIAN TOTE</strong>
+            <p>ITALIAN CALFSKIN</p>
+            <span class="product-price">$1,450.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="curated-section">
+        <h3 class="acquired-title">CURATED ADDITIONS</h3>
+        <div class="curated-grid">
+          <!-- IMAGE: Archivist Ring -->
+          <div class="curated-card" data-page="product">
+            <img src="assets/placeholder-product.jpg" alt="Archivist Ring" class="curated-img curated-img--ring" data-image="curated-ring">
+            <span class="curated-name">ARCHIVIST RING</span>
+            <span class="curated-price">$320.00</span>
+          </div>
+          <!-- IMAGE: Eclipse Shades -->
+          <div class="curated-card" data-page="product">
+            <img src="assets/placeholder-product.jpg" alt="Eclipse Shades" class="curated-img curated-img--shades" data-image="curated-shades">
+            <span class="curated-name">ECLIPSE SHADES</span>
+            <span class="curated-price">$450.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: USER PROFILE
+============================================================ -->
+<main id="page-profile" class="page">
+  <div class="profile-layout">
+    <!-- Sidebar -->
+    <aside class="profile-sidebar">
+      <h2 class="profile-sidebar-title">My Profile</h2>
+      <p class="profile-sidebar-sub">Manage your account details and order history.</p>
+      <nav class="profile-nav">
+        <a href="#" class="profile-nav-link active" data-section="dashboard">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          Dashboard
+        </a>
+        <a href="#" class="profile-nav-link" data-section="orders">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Order History
+        </a>
+        <a href="#" class="profile-nav-link" data-section="addresses">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Saved Addresses
+        </a>
+        <a href="#" class="profile-nav-link" data-section="payment">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          Payment Methods
+        </a>
+        <a href="#" class="profile-nav-link" data-section="settings">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          Account Settings
+        </a>
+        <div class="profile-nav-divider"></div>
+        <a href="#" class="profile-nav-link" id="profile-signout">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Sign Out
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Profile Content Sections -->
+    <div class="profile-content">
+
+      <!-- DASHBOARD SECTION -->
+      <section class="profile-section active" data-section="dashboard">
+        <div class="profile-welcome-row">
+          <div>
+            <h1 class="profile-welcome">Welcome back, Elara.</h1>
+            <p class="profile-member">Member since 2022</p>
+            <div class="profile-tier">
+              <span class="tier-badge">TIER: NOIR</span>
+              <span class="tier-points">1,250 points to next tier</span>
+            </div>
+          </div>
+          <button class="btn btn-primary">View Rewards</button>
+        </div>
+
+        <div class="profile-dashboard-grid">
+          <div class="recent-order-card">
+            <div class="recent-order-header">
+              <h3>Recent Order</h3>
+              <span class="order-status">In Transit</span>
+            </div>
+            <p class="order-ref">#ORD-9982-FX</p>
+            <div class="recent-order-item">
+              <!-- IMAGE: Recent Order - Structured Wool Blazer -->
+              <img src="assets/placeholder-product.jpg" alt="Structured Wool Blazer" class="recent-order-img" data-image="recent-order-blazer">
+              <div class="recent-order-info">
+                <strong>Structured Wool Blazer</strong>
+                <p>Size: M | Color: Onyx</p>
+                <span class="accent">$850.00</span>
+              </div>
+            </div>
+            <div class="recent-order-actions">
+              <a href="#" class="text-link">Track Package</a>
+              <a href="#" class="text-link">View Details</a>
+            </div>
+          </div>
+
+          <div class="default-address-card">
+            <div class="address-header">
+              <h3>Default Address</h3>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <p><strong>Elara Vance</strong><br>1000 Fashion Avenue<br>Suite 4B<br>New York, NY 10001<br>United States</p>
+            <a href="#" class="text-link edit-link" data-section-trigger="addresses">✎ Edit Address</a>
+          </div>
+        </div>
+
+        <div class="saved-for-later">
+          <div class="saved-header">
+            <h3>Saved for Later</h3>
+            <a href="#" class="text-link">View All</a>
+          </div>
+          <div class="saved-grid">
+            <!-- IMAGE: The Sculptural Tote (Saved) -->
+            <div class="saved-card">
+              <button class="heart-btn active" aria-label="Unsave">♥</button>
+              <img src="assets/placeholder-product.jpg" alt="The Sculptural Tote" class="saved-img saved-img--tote-white" data-image="saved-tote">
+              <p class="saved-name">The Sculptural Tote</p>
+              <span class="saved-price">$420.00</span>
+            </div>
+            <!-- IMAGE: Molten Signet Ring (Saved) -->
+            <div class="saved-card">
+              <button class="heart-btn active" aria-label="Unsave">♥</button>
+              <img src="assets/placeholder-product.jpg" alt="Molten Signet Ring" class="saved-img saved-img--ring-gold" data-image="saved-ring">
+              <p class="saved-name">Molten Signet Ring</p>
+              <span class="saved-price">$290.00</span>
+            </div>
+            <!-- IMAGE: Architectural Mule (Saved) -->
+            <div class="saved-card">
+              <button class="heart-btn active" aria-label="Unsave">♥</button>
+              <img src="assets/placeholder-product.jpg" alt="Architectural Mule" class="saved-img saved-img--mule" data-image="saved-mule">
+              <p class="saved-name">Architectural Mule</p>
+              <span class="saved-price">$550.00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORDER HISTORY SECTION -->
+      <section class="profile-section" data-section="orders">
+        <div class="section-header-row">
+          <h2 class="profile-section-title">Order History</h2>
+          <div class="filter-dropdown">
+            <select class="form-select">
+              <option>All Orders</option>
+              <option>Last 30 Days</option>
+              <option>Last 6 Months</option>
+              <option>Last Year</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="orders-list">
+          <div class="order-card">
+            <div class="order-card-header">
+              <div class="order-meta">
+                <span class="order-id">#ORD-9982-FX</span>
+                <span class="order-date">Placed on Oct 15, 2024</span>
+              </div>
+              <span class="order-status-badge delivered">Delivered</span>
+            </div>
+            <div class="order-items">
+              <!-- IMAGE: Structured Wool Blazer (Order #ORD-9982-FX) -->
+              <div class="order-item">
+                <img src="assets/placeholder-product.jpg" alt="Structured Wool Blazer" class="order-item-img" data-image="order-blazer-9982">
+                <div class="order-item-details">
+                  <strong>Structured Wool Blazer</strong>
+                  <p>Size: M | Color: Onyx</p>
+                  <span>$850.00</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card-footer">
+              <div class="order-total">
+                <span>Total:</span>
+                <strong class="accent">$920.00</strong>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-ghost btn-sm">View Details</button>
+                <button class="btn btn-primary btn-sm">Reorder</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-card">
+            <div class="order-card-header">
+              <div class="order-meta">
+                <span class="order-id">#ORD-8871-AB</span>
+                <span class="order-date">Placed on Sep 28, 2024</span>
+              </div>
+              <span class="order-status-badge in-transit">In Transit</span>
+            </div>
+            <div class="order-items">
+              <!-- IMAGE: The Sculptural Tote (Order #ORD-8871-AB) -->
+              <div class="order-item">
+                <img src="assets/placeholder-product.jpg" alt="The Sculptural Tote" class="order-item-img" data-image="order-tote-8871">
+                <div class="order-item-details">
+                  <strong>The Sculptural Tote</strong>
+                  <p>Color: White</p>
+                  <span>$420.00</span>
+                </div>
+              </div>
+              <!-- IMAGE: Minimalist Leather Belt (Order #ORD-8871-AB) -->
+              <div class="order-item">
+                <img src="assets/placeholder-product.jpg" alt="Minimalist Leather Belt" class="order-item-img" data-image="order-belt-8871">
+                <div class="order-item-details">
+                  <strong>Minimalist Leather Belt</strong>
+                  <p>Size: 32 | Color: Black</p>
+                  <span>$180.00</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card-footer">
+              <div class="order-total">
+                <span>Total:</span>
+                <strong class="accent">$620.00</strong>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-ghost btn-sm">Track Package</button>
+                <button class="btn btn-ghost btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-card">
+            <div class="order-card-header">
+              <div class="order-meta">
+                <span class="order-id">#ORD-7734-XZ</span>
+                <span class="order-date">Placed on Aug 12, 2024</span>
+              </div>
+              <span class="order-status-badge delivered">Delivered</span>
+            </div>
+            <div class="order-items">
+              <!-- IMAGE: Silk Evening Dress (Order #ORD-7734-XZ) -->
+              <div class="order-item">
+                <img src="assets/placeholder-product.jpg" alt="Silk Evening Dress" class="order-item-img" data-image="order-dress-7734">
+                <div class="order-item-details">
+                  <strong>Silk Evening Dress</strong>
+                  <p>Size: S | Color: Midnight</p>
+                  <span>$1,200.00</span>
+                </div>
+              </div>
+            </div>
+            <div class="order-card-footer">
+              <div class="order-total">
+                <span>Total:</span>
+                <strong class="accent">$1,270.00</strong>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-ghost btn-sm">View Details</button>
+                <button class="btn btn-primary btn-sm">Buy Again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SAVED ADDRESSES SECTION -->
+      <section class="profile-section" data-section="addresses">
+        <div class="section-header-row">
+          <h2 class="profile-section-title">Saved Addresses</h2>
+          <button class="btn btn-primary btn-sm" id="add-address-btn">+ Add New Address</button>
+        </div>
+
+        <div class="addresses-grid">
+          <div class="address-card default">
+            <div class="address-card-header">
+              <span class="address-badge">Default</span>
+              <div class="address-actions">
+                <button class="icon-btn" title="Edit">✎</button>
+                <button class="icon-btn" title="Delete">✕</button>
+              </div>
+            </div>
+            <div class="address-content">
+              <strong>Elara Vance</strong>
+              <p>1000 Fashion Avenue<br>Suite 4B<br>New York, NY 10001<br>United States</p>
+              <p class="address-phone">+1 (555) 123-4567</p>
+            </div>
+          </div>
+
+          <div class="address-card">
+            <div class="address-card-header">
+              <span class="address-badge secondary">Work</span>
+              <div class="address-actions">
+                <button class="icon-btn" title="Edit">✎</button>
+                <button class="icon-btn" title="Delete">✕</button>
+              </div>
+            </div>
+            <div class="address-content">
+              <strong>Elara Vance</strong>
+              <p>450 Madison Avenue<br>Floor 15<br>New York, NY 10022<br>United States</p>
+              <p class="address-phone">+1 (555) 987-6543</p>
+            </div>
+            <button class="btn btn-ghost btn-sm btn-set-default">Set as Default</button>
+          </div>
+        </div>
+
+        <!-- Add Address Form (hidden by default) -->
+        <form class="address-form" id="address-form" style="display: none;">
+          <h3>Add New Address</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" class="form-input" placeholder="First name" />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" class="form-input" placeholder="Last name" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Address Line 1</label>
+            <input type="text" class="form-input" placeholder="Street address" />
+          </div>
+          <div class="form-group">
+            <label>Address Line 2 (Optional)</label>
+            <input type="text" class="form-input" placeholder="Apt, suite, unit, etc." />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>City</label>
+              <input type="text" class="form-input" placeholder="City" />
+            </div>
+            <div class="form-group">
+              <label>State</label>
+              <input type="text" class="form-input" placeholder="State" />
+            </div>
+            <div class="form-group">
+              <label>ZIP Code</label>
+              <input type="text" class="form-input" placeholder="ZIP" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-input" placeholder="+1 (555) 000-0000" />
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-ghost" id="cancel-address">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Address</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- PAYMENT METHODS SECTION -->
+      <section class="profile-section" data-section="payment">
+        <div class="section-header-row">
+          <h2 class="profile-section-title">Payment Methods</h2>
+          <button class="btn btn-primary btn-sm" id="add-payment-btn">+ Add Payment Method</button>
+        </div>
+
+        <div class="payment-methods-list">
+          <div class="payment-card default">
+            <div class="payment-card-icon">💳</div>
+            <div class="payment-card-info">
+              <div class="payment-card-header">
+                <strong>Visa ending in 4242</strong>
+                <span class="payment-badge">Default</span>
+              </div>
+              <p class="payment-expiry">Expires 12/26</p>
+              <p class="payment-name">Elara Vance</p>
+            </div>
+            <div class="payment-card-actions">
+              <button class="icon-btn" title="Edit">✎</button>
+              <button class="icon-btn" title="Delete">✕</button>
+            </div>
+          </div>
+
+          <div class="payment-card">
+            <div class="payment-card-icon">💳</div>
+            <div class="payment-card-info">
+              <div class="payment-card-header">
+                <strong>Mastercard ending in 8888</strong>
+              </div>
+              <p class="payment-expiry">Expires 08/25</p>
+              <p class="payment-name">Elara Vance</p>
+            </div>
+            <div class="payment-card-actions">
+              <button class="icon-btn" title="Set Default">★</button>
+              <button class="icon-btn" title="Edit">✎</button>
+              <button class="icon-btn" title="Delete">✕</button>
+            </div>
+          </div>
+
+          <div class="payment-card">
+            <div class="payment-card-icon">🏦</div>
+            <div class="payment-card-info">
+              <div class="payment-card-header">
+                <strong>American Express ending in 1001</strong>
+              </div>
+              <p class="payment-expiry">Expires 03/27</p>
+              <p class="payment-name">Elara Vance</p>
+            </div>
+            <div class="payment-card-actions">
+              <button class="icon-btn" title="Set Default">★</button>
+              <button class="icon-btn" title="Edit">✎</button>
+              <button class="icon-btn" title="Delete">✕</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="payment-security-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Your payment information is securely stored and encrypted.</span>
+        </div>
+      </section>
+
+      <!-- ACCOUNT SETTINGS SECTION -->
+      <section class="profile-section" data-section="settings">
+        <h2 class="profile-section-title">Account Settings</h2>
+
+        <div class="settings-group">
+          <h3>Personal Information</h3>
+          <form class="settings-form" id="personal-info-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" class="form-input" id="settings-firstname" value="Elara" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" class="form-input" id="settings-lastname" value="Vance" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" class="form-input" id="settings-email" value="elara.vance@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" class="form-input" value="+1 (555) 123-4567" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Save Changes</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="settings-group">
+          <h3>Change Password</h3>
+          <form class="settings-form" id="password-form">
+            <div class="form-group">
+              <label>Current Password</label>
+              <input type="password" class="form-input" placeholder="Enter current password" />
+            </div>
+            <div class="form-group">
+              <label>New Password</label>
+              <input type="password" class="form-input" placeholder="Min. 8 characters" />
+            </div>
+            <div class="form-group">
+              <label>Confirm New Password</label>
+              <input type="password" class="form-input" placeholder="Confirm new password" />
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Update Password</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="settings-group">
+          <h3>Communication Preferences</h3>
+          <div class="preferences-list">
+            <label class="preference-item">
+              <input type="checkbox" checked />
+              <div class="preference-content">
+                <strong>Order Updates</strong>
+                <span>Receive notifications about your order status</span>
+              </div>
+            </label>
+            <label class="preference-item">
+              <input type="checkbox" checked />
+              <div class="preference-content">
+                <strong>Promotional Emails</strong>
+                <span>New arrivals, exclusive offers, and style inspiration</span>
+              </div>
+            </label>
+            <label class="preference-item">
+              <input type="checkbox" />
+              <div class="preference-content">
+                <strong>SMS Notifications</strong>
+                <span>Text messages for shipping updates</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-group settings-danger">
+          <h3>Account Actions</h3>
+          <div class="danger-actions">
+            <button class="btn btn-ghost-danger" id="logout-all-devices">Log Out All Devices</button>
+            <button class="btn btn-danger" id="delete-account">Delete Account</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner footer-inner--profile">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+      <div class="footer-newsletter">
+        <p class="footer-newsletter-label">JOIN OUR PRIVATE LIST.</p>
+        <div class="footer-newsletter-row">
+          <input type="email" class="footer-email-input" placeholder="EMAIL ADDRESS" />
+          <button class="footer-email-submit">→</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: EDITORIAL
+============================================================ -->
+<main id="page-editorial" class="page">
+  <section class="editorial-hero">
+    <div class="editorial-hero-inner">
+      <span class="editorial-vol accent">VOLUME. 04</span>
+      <h1 class="editorial-hero-title">SILK & STRUCTURE</h1>
+      <p class="editorial-hero-sub">An exploration of fluid dynamics against brutalist forms. The new collection redefines the boundary between architecture and movement.</p>
+      <a href="#" class="btn btn-ghost-dark">EXPLORE THE EDIT</a>
+    </div>
+  </section>
+
+  <section class="section editorial-fragments">
+    <div class="fragments-header">
+      <div>
+        <h2 class="fragments-title">Curated Fragments</h2>
+        <p class="fragments-sub">Selected pieces from the Autumn/Winter archive.</p>
+      </div>
+      <a href="#" class="text-link accent" data-page="shop-all">VIEW COMPLETE ARCHIVE</a>
+    </div>
+
+    <div class="fragments-grid">
+      <div class="fragment-card fragment-card--large" data-page="product">
+        <div class="fragment-img fragment-img--tote-brown"></div>
+        <div class="fragment-info">
+          <span class="fragment-num">ACQUISITION 001</span>
+          <h3 class="fragment-name">The Structured Tote</h3>
+          <p class="fragment-material">Calfskin / Obsidian</p>
+        </div>
+        <span class="fragment-price accent">$1,250</span>
+      </div>
+      <div class="fragment-card fragment-card--small" data-page="product">
+        <div class="fragment-img fragment-img--rings"></div>
+        <div class="fragment-info">
+          <span class="fragment-num">ACQUISITION 002</span>
+          <h3 class="fragment-name">Brutalist Bands</h3>
+          <p class="fragment-material">Sterling Silver / Raw</p>
+        </div>
+        <span class="fragment-price accent">$380</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline accent">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<!-- ============================================================
+     PAGE: AUTH (Login / Signup)
+============================================================ -->
+<main id="page-auth" class="page">
+  <section class="auth-section">
+    <div class="auth-container">
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="signin">SIGN IN</button>
+        <button class="auth-tab" data-tab="signup">CREATE ACCOUNT</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form class="auth-form active" id="signin-form">
+        <h2 class="auth-title">Welcome Back</h2>
+        <p class="auth-subtitle">Sign in to access your orders, saved items, and exclusive rewards.</p>
+
+        <div class="form-group">
+          <label for="signin-email">Email Address</label>
+          <input type="email" id="signin-email" class="form-input" placeholder="your@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="signin-password">Password</label>
+          <input type="password" id="signin-password" class="form-input" placeholder="Enter your password" required />
+          <button type="button" class="password-toggle" data-target="signin-password">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox-label">
+            <input type="checkbox" id="remember-me" />
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="text-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">SIGN IN</button>
+
+        <div class="auth-error" id="signin-error"></div>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form class="auth-form" id="signup-form">
+        <h2 class="auth-title">Create Account</h2>
+        <p class="auth-subtitle">Join THE ARCHIVE for exclusive access to new arrivals and member rewards.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="signup-firstname">First Name</label>
+            <input type="text" id="signup-firstname" class="form-input" placeholder="First name" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-lastname">Last Name</label>
+            <input type="text" id="signup-lastname" class="form-input" placeholder="Last name" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" class="form-input" placeholder="your@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" class="form-input" placeholder="Min. 8 characters" minlength="8" required />
+          <button type="button" class="password-toggle" data-target="signup-password">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+          <p class="form-hint">Must be at least 8 characters with one number and one uppercase letter.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-confirm">Confirm Password</label>
+          <input type="password" id="signup-confirm" class="form-input" placeholder="Confirm password" required />
+        </div>
+
+        <label class="checkbox-label checkbox-full">
+          <input type="checkbox" id="terms-agree" required />
+          <span>I agree to the <a href="#" class="text-link">Terms of Service</a> and <a href="#" class="text-link">Privacy Policy</a></span>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-full">CREATE ACCOUNT</button>
+
+        <div class="auth-error" id="signup-error"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">THE ARCHIVE</span>
+        <p class="footer-tagline accent">© 2024 THE ARCHIVE. CURATED EXCELLENCE.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">SUSTAINABILITY</a>
+        <a href="#" class="footer-link">SHIPPING</a>
+        <a href="#" class="footer-link">CONTACT</a>
+      </div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">NEWSLETTER</a>
+        <a href="#" class="footer-link">PRIVACY</a>
+        <a href="#" class="footer-link">TERMS</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
